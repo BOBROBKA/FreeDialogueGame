@@ -31,8 +31,8 @@ public class InterfaceFSM : MonoBehaviour
 
         _fsm = new FSM();
 
-        var inspectionState = new InspectionState(context, _fsm, InterfaceStatesIds.InspectionState());
-        var dialogueState = new DialogueState(context, _fsm, InterfaceStatesIds.DialogueState());
+        var inspectionState = new InspectionState(context, _fsm, InterfaceStatesIds.InspectionState(), 2.4f);
+        var dialogueState = new DialogueState(context, _fsm, InterfaceStatesIds.DialogueState(), 2.4f);
 
         _fsm.AddState(inspectionState);
         _fsm.AddState(dialogueState);
