@@ -1,34 +1,22 @@
 using UnityEngine;
 
-public enum ImplantType
-{
-    Arm,
-    Leg,
-    Optics,
-    Spine,
-    Neural,
-    Other
-}
-
 
 [CreateAssetMenu(
-    fileName = "New Implant Preset",
-    menuName = "Game/Items/Implant Preset"
+    fileName = "New Item Preset",
+    menuName = "Game/Items/Item Preset"
 )]
-public class ImplantPreset : ScriptableObject
+public class ItemPreset : ScriptableObject
 {
     [Header("Visual")]
     [SerializeField] private Sprite icon;
 
     [Header("Model")]
     [SerializeField] private string modelName;
-    [SerializeField] private ImplantType implantType;
 
     [Header("Economy")]
     [SerializeField] private int basePrice;
 
     public Sprite Icon => icon;
     public string ModelName => modelName;
-    public ImplantType Type => implantType;
     public int BasePrice => basePrice;
 }

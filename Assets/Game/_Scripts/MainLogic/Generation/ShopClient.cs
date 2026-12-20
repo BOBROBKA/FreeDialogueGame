@@ -14,7 +14,7 @@ public class ShopClient : MonoBehaviour
     private int pressure;
 
     public void Initialize(
-        ImplantPreset preset,
+        ItemPreset preset,
         ImplantStatus status,
         string serialNumber,
         int offeredPrice,

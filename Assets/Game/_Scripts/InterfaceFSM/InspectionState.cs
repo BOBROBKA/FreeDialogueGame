@@ -35,5 +35,9 @@ public class InspectionState : FsmState
         {
             base._FSM.SetState(InterfaceStatesIds.DialogueState());
         }
+        if(PlayerInput.isSwitchBack())
+        {
+            base._FSM.SetState(InterfaceStatesIds.TableteState());
+        }
     }
 }

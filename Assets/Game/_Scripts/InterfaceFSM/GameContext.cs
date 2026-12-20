@@ -14,6 +14,7 @@ public class GameContext
     public TMP_InputField DialogueInput;
 
     public GameObject ItemInteraction;
+    public Tablete Tablete;
 
     public GameContext(
         CameraController cameraController,
@@ -22,7 +23,8 @@ public class GameContext
         GameObject inspectionUI,
         GameObject dialogueUI,
         TMP_InputField dialogueInput,
-        GameObject itemInteraction)
+        GameObject itemInteraction,
+        Tablete tablete)
     {
         CameraController = cameraController;
         InspectionCameraPoint = inspectionCameraPoint;
@@ -31,5 +33,6 @@ public class GameContext
         DialogueUI = dialogueUI;
         DialogueInput = dialogueInput;
         ItemInteraction = itemInteraction;
+        Tablete = tablete;
     }
 }

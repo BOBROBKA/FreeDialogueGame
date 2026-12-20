@@ -14,7 +14,7 @@ public enum ImplantStatus
 [Serializable]
 public class ItemData
 {
-    public ImplantPreset Preset { get; private set; }
+    public ItemPreset Preset { get; private set; }
 
     public ImplantStatus Status { get; private set; }
 
@@ -23,7 +23,7 @@ public class ItemData
     public int OfferedPrice { get; private set; }
 
     public ItemData(
-        ImplantPreset preset,
+        ItemPreset preset,
         ImplantStatus status,
         string serialNumber,
         int offeredPrice)

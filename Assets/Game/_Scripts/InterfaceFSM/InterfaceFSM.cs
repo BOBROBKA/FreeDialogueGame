@@ -14,6 +14,7 @@ public class InterfaceFSM : MonoBehaviour
 
     [Header("Interaction")]
     [SerializeField] private GameObject itemInteraction;
+    [SerializeField] private Tablete tablete;
 
     private FSM _fsm;
 
@@ -26,16 +27,19 @@ public class InterfaceFSM : MonoBehaviour
             inspectionUI,
             dialogueUI,
             dialogueInput,
-            itemInteraction
+            itemInteraction,
+            tablete
         );
 
         _fsm = new FSM();
 
         var inspectionState = new InspectionState(context, _fsm, InterfaceStatesIds.InspectionState(), 2.4f);
         var dialogueState = new DialogueState(context, _fsm, InterfaceStatesIds.DialogueState(), 2.4f);
+        var tableteState = new TableteState(context, _fsm, InterfaceStatesIds.TableteState(), 2.4f);
 
         _fsm.AddState(inspectionState);
         _fsm.AddState(dialogueState);
+        _fsm.AddState(tableteState);
 
         // AddState автоматически назначает первое состояние,
         // но не вызывает Enter().
