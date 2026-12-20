@@ -10,50 +10,51 @@ public class DialogueText : MonoBehaviour
     [SerializeField] private AudioClip typingSound;
 
     [Header("Typing")]
+    [Min(0f)]
     [SerializeField] private float characterDelay = 0.035f;
-    [SerializeField] private float punctuationDelay = 0.15f;
 
+    [Min(0f)]
+    [SerializeField] private float punctuationDelay = 0.15f;
 
     private Coroutine typingCoroutine;
     private bool isTyping;
+    private bool blockedByShutters;
 
     public void ShowText(string message)
     {
-        if (typingCoroutine != null)
-            StopCoroutine(typingCoroutine);
+        if (blockedByShutters || text == null)
+            return;
 
-        typingCoroutine = StartCoroutine(TypeText(message));
-    }
+        StopTyping();
 
-    private IEnumerator TypeText(string message)
-    {
-        isTyping = true;
-
-        text.text = message;
+        text.text = message ?? string.Empty;
         text.maxVisibleCharacters = 0;
-
         text.ForceMeshUpdate();
 
         int characterCount = text.textInfo.characterCount;
+        if (characterCount == 0)
+            return;
 
+        isTyping = true;
+        typingCoroutine = StartCoroutine(TypeText(characterCount));
+    }
+
+    private IEnumerator TypeText(int characterCount)
+    {
         for (int i = 0; i < characterCount; i++)
         {
             text.maxVisibleCharacters = i + 1;
+            char currentChar = text.textInfo.characterInfo[i].character;
 
-            if (typingSound != null &&
-                !char.IsWhiteSpace(message[i]))
+            if (audioSource != null && typingSound != null &&
+                !char.IsWhiteSpace(currentChar))
             {
                 audioSource.PlayOneShot(typingSound);
             }
 
             float delay = characterDelay;
-
-            char currentChar = message[i];
-
-            if (currentChar == '.' ||
-                currentChar == ',' ||
-                currentChar == '!' ||
-                currentChar == '?')
+            if (currentChar == '.' || currentChar == ',' ||
+                currentChar == '!' || currentChar == '?')
             {
                 delay += punctuationDelay;
             }
@@ -67,13 +68,37 @@ public class DialogueText : MonoBehaviour
 
     public void SkipText()
     {
-        if (!isTyping) return;
+        if (!isTyping || text == null)
+            return;
 
-        StopCoroutine(typingCoroutine);
-
+        StopTyping();
         text.maxVisibleCharacters = text.textInfo.characterCount;
+    }
+
+    public void SetBlockedByShutters(bool blocked)
+    {
+        blockedByShutters = blocked;
+
+        if (!blocked)
+            return;
+
+        StopTyping();
+
+        if (text != null)
+        {
+            text.text = string.Empty;
+            text.maxVisibleCharacters = 0;
+        }
+    }
+
+    private void StopTyping()
+    {
+        if (typingCoroutine != null)
+        {
+            StopCoroutine(typingCoroutine);
+            typingCoroutine = null;
+        }
 
         isTyping = false;
-        typingCoroutine = null;
     }
 }

@@ -18,6 +18,7 @@ public class ClientGenerator : MonoBehaviour
 
     [Header("Monitor")]
     [SerializeField] private ItemMonitor itemMonitor;
+    [SerializeField] private DialogueManager dialogueManager;
 
     [Header("Tablet lists")]
     [Range(1, 200)]
@@ -26,18 +27,20 @@ public class ClientGenerator : MonoBehaviour
     [Range(1, 3)]
     [SerializeField] private int bannedModelCount = 3;
 
+    public ShopClient CurrentClient { get; private set; }
+
     private void Start()
     {
         GenerateClient();
     }
 
-    private void GenerateClient()
+    public bool GenerateClient()
     {
         if (clientPrefab == null || spawnPoint == null ||
             storyDatabase == null || itemMonitor == null)
         {
             Debug.LogError("ClientGenerator: заполни ссылки в Inspector.", this);
-            return;
+            return false;
         }
 
         var validItems = new List<ItemPreset>();
@@ -53,7 +56,7 @@ public class ClientGenerator : MonoBehaviour
         if (validItems.Count == 0)
         {
             Debug.LogError("ClientGenerator: нужны пресеты с названием модели.", this);
-            return;
+            return false;
         }
 
         ItemPreset preset = validItems[Random.Range(0, validItems.Count)];
@@ -73,7 +76,7 @@ public class ClientGenerator : MonoBehaviour
         {
             Debug.LogError("На префабе клиента нет ShopClient.", clientObject);
             Destroy(clientObject);
-            return;
+            return false;
         }
 
         client.Initialize(
@@ -84,9 +87,23 @@ public class ClientGenerator : MonoBehaviour
         List<string> stolenIds = BuildStolenLog(serialNumber, status);
         List<string> bannedModels = BuildBannedList(validItems, modelName, status);
 
+        ShopClient previousClient = CurrentClient;
+        CurrentClient = client;
+
+        if (previousClient != null)
+        {
+            previousClient.gameObject.SetActive(false);
+            Destroy(previousClient.gameObject);
+        }
+
+        if (dialogueManager != null)
+            dialogueManager.SetClient(client);
+
         itemMonitor.ShowItem(
             preset.Icon, serialNumber, modelName, stolenIds, bannedModels
         );
+
+        return true;
     }
 
     private List<string> BuildStolenLog(string currentId, ImplantStatus status)
@@ -94,7 +111,7 @@ public class ClientGenerator : MonoBehaviour
         int count = Mathf.Clamp(stolenLogCount, 1, 200);
         var logs = new List<string>(count);
 
-        // Даже для Safe и Banned не даём случайному номеру совпасть с текущим.
+        // Текущий номер попадает в ленту только при статусе Stolen.
         var used = new HashSet<string> { currentId };
         if (status == ImplantStatus.Stolen)
             logs.Add(currentId);

@@ -1,0 +1,1469 @@
+fileFormatVersion: 2
+guid: cac5bb1460d4def488c18f56724edacf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7284474667729352776
+    second: iron-shutter_0
+  - first:
+      213: 1546714046289931396
+    second: iron-shutter_1
+  - first:
+      213: 8367402683096380983
+    second: iron-shutter_2
+  - first:
+      213: 8799537579481521578
+    second: iron-shutter_3
+  - first:
+      213: 5981793400500726456
+    second: iron-shutter_4
+  - first:
+      213: -2193768139146518717
+    second: iron-shutter_5
+  - first:
+      213: -5815882760107999542
+    second: iron-shutter_6
+  - first:
+      213: 7197468893078018414
+    second: iron-shutter_7
+  - first:
+      213: -6846771474641854004
+    second: iron-shutter_8
+  - first:
+      213: -5875667472404428597
+    second: iron-shutter_9
+  - first:
+      213: 7274410973290779698
+    second: iron-shutter_10
+  - first:
+      213: 5663141846555091642
+    second: iron-shutter_11
+  - first:
+      213: 461145273604750669
+    second: iron-shutter_12
+  - first:
+      213: -4514763641473370841
+    second: iron-shutter_13
+  - first:
+      213: 754251685224053871
+    second: iron-shutter_14
+  - first:
+      213: 2572720856902728846
+    second: iron-shutter_15
+  - first:
+      213: -1901323356185874514
+    second: iron-shutter_16
+  - first:
+      213: -9167781582325555303
+    second: iron-shutter_17
+  - first:
+      213: -6777661021071050695
+    second: iron-shutter_18
+  - first:
+      213: 781504389620795847
+    second: iron-shutter_19
+  - first:
+      213: 2761972603864663338
+    second: iron-shutter_20
+  - first:
+      213: 7819198548705371993
+    second: iron-shutter_21
+  - first:
+      213: 4974537291039808938
+    second: iron-shutter_22
+  - first:
+      213: 5264141237444077416
+    second: iron-shutter_23
+  - first:
+      213: 4562641251599163287
+    second: iron-shutter_24
+  - first:
+      213: 78572585287792328
+    second: iron-shutter_25
+  - first:
+      213: -2834777976970363069
+    second: iron-shutter_26
+  - first:
+      213: 8764347302138259240
+    second: iron-shutter_27
+  - first:
+      213: -7590919347864986876
+    second: iron-shutter_28
+  - first:
+      213: 2681467134592796739
+    second: iron-shutter_29
+  - first:
+      213: -2755219929266441216
+    second: iron-shutter_30
+  - first:
+      213: 7335490544410771294
+    second: iron-shutter_31
+  - first:
+      213: -9152674444697383369
+    second: iron-shutter_32
+  - first:
+      213: 478797872201289423
+    second: iron-shutter_33
+  - first:
+      213: -8509993528527357062
+    second: iron-shutter_34
+  - first:
+      213: 3441224054188650432
+    second: iron-shutter_35
+  - first:
+      213: -6785447083082469941
+    second: iron-shutter_36
+  - first:
+      213: 7089223089530775063
+    second: iron-shutter_37
+  - first:
+      213: -8791570078278911410
+    second: iron-shutter_38
+  - first:
+      213: 2505910751004785365
+    second: iron-shutter_39
+  - first:
+      213: -6636405618945702610
+    second: iron-shutter_40
+  - first:
+      213: -1363515569363537846
+    second: iron-shutter_41
+  - first:
+      213: 779228457066854456
+    second: iron-shutter_42
+  - first:
+      213: -2752995186132861726
+    second: iron-shutter_43
+  - first:
+      213: -7530934211157061034
+    second: iron-shutter_44
+  - first:
+      213: -2085422413222803255
+    second: iron-shutter_45
+  - first:
+      213: 752230505139888322
+    second: iron-shutter_46
+  - first:
+      213: -1814148355702444800
+    second: iron-shutter_47
+  - first:
+      213: 8706311036066276593
+    second: iron-shutter_48
+  - first:
+      213: -5887971196401050900
+    second: iron-shutter_49
+  - first:
+      213: -8762419954635781151
+    second: iron-shutter_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: iron-shutter_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1743
+        height: 887
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b709ae62e858ea90800000000000000
+      internalID: -7284474667729352776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_1
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 877
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ce732fa38077510800000000000000
+      internalID: 1546714046289931396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_2
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 878
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7363c9a686cfe1470800000000000000
+      internalID: 8367402683096380983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_3
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 862
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad52bc7ecc3e1a70800000000000000
+      internalID: 8799537579481521578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_4
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 846
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba2f94a769930350800000000000000
+      internalID: 5981793400500726456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 103
+        width: 48
+        height: 681
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f1a92208b2e81e0800000000000000
+      internalID: -2193768139146518717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_6
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 59
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceb17c8175d94fa0800000000000000
+      internalID: -5815882760107999542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_7
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 51
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69d6dd03db82e360800000000000000
+      internalID: 7197468893078018414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_8
+      rect:
+        serializedVersion: 2
+        x: 732
+        y: 65
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1e1bb9e916bf0a0800000000000000
+      internalID: -6846771474641854004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_9
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 49
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc84401809f657ea0800000000000000
+      internalID: -5875667472404428597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_10
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 39
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234533d1d36e3f460800000000000000
+      internalID: 7274410973290779698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_11
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 51
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2e09c3185879e40800000000000000
+      internalID: 5663141846555091642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_12
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 37
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4dbf0fde21566600800000000000000
+      internalID: 461145273604750669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_13
+      rect:
+        serializedVersion: 2
+        x: 1653
+        y: 15
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725712963665851c0800000000000000
+      internalID: -4514763641473370841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_14
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cf40959e3a77a00800000000000000
+      internalID: 754251685224053871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_15
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 23
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cfced0df324b320800000000000000
+      internalID: 2572720856902728846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_16
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 31
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf236f2b742d95e0800000000000000
+      internalID: -1901323356185874514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_17
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 33
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fdd1f493f75c080800000000000000
+      internalID: -9167781582325555303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_18
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 31
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9387c0ff539e0f1a0800000000000000
+      internalID: -6777661021071050695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_19
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 39
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c981cd0a1678da00800000000000000
+      internalID: 781504389620795847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_20
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 33
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25c6bc137f745620800000000000000
+      internalID: 2761972603864663338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_21
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 13
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95765d3f6af538c60800000000000000
+      internalID: 7819198548705371993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_22
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 33
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad9c5a5f4b190540800000000000000
+      internalID: 4974537291039808938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_23
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 15
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867e659909cfd0940800000000000000
+      internalID: 5264141237444077416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_24
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 18
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f9c1f5b02c15f30800000000000000
+      internalID: 4562641251599163287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_25
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 15
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6b92b9955271100800000000000000
+      internalID: 78572585287792328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_26
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 2
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fb4910378d8a8d0800000000000000
+      internalID: -2834777976970363069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_27
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 15
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827aa109f6731a970800000000000000
+      internalID: 8764347302138259240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_28
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 7
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b1edf4213a7a690800000000000000
+      internalID: -7590919347864986876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_29
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 9
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348c942e62c763520800000000000000
+      internalID: 2681467134592796739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_30
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 25
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0043ff5721e73c9d0800000000000000
+      internalID: -2755219929266441216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_31
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 21
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f37d8f8c5ecc560800000000000000
+      internalID: 7335490544410771294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_32
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 15
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e4403e51b2bf080800000000000000
+      internalID: -9152674444697383369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_33
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 15
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce45c3c02805a600800000000000000
+      internalID: 478797872201289423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_34
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 17
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bf04349fd66e980800000000000000
+      internalID: -8509993528527357062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_35
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 15
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfa17e7b0fa1cf20800000000000000
+      internalID: 3441224054188650432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_36
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 23
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcda8aa24df35d1a0800000000000000
+      internalID: -6785447083082469941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_37
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 27
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 716aaf0f6daf16260800000000000000
+      internalID: 7089223089530775063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_38
+      rect:
+        serializedVersion: 2
+        x: 1385
+        y: 11
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a7b32f7911ef580800000000000000
+      internalID: -8791570078278911410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_39
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 17
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5daf8781d88c6c220800000000000000
+      internalID: 2505910751004785365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_40
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 29
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e25c5513040c6e3a0800000000000000
+      internalID: -6636405618945702610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_41
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 15
+        width: 46
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a403f5a50d1d31de0800000000000000
+      internalID: -1363515569363537846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_42
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 17
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8387856372060da00800000000000000
+      internalID: 779228457066854456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_43
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 17
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecb036d6756bc9d0800000000000000
+      internalID: -2752995186132861726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_44
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 15
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652952d4c3fbc7790800000000000000
+      internalID: -7530934211157061034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_45
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 17
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8873d3d571f03e0800000000000000
+      internalID: -2085422413222803255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_46
+      rect:
+        serializedVersion: 2
+        x: 1010
+        y: 18
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c06310b8a5707a00800000000000000
+      internalID: 752230505139888322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_47
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 15
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d2f78aea9d2d6e0800000000000000
+      internalID: -1814148355702444800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_48
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 17
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f42bc062c703d870800000000000000
+      internalID: 8706311036066276593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_49
+      rect:
+        serializedVersion: 2
+        x: 1305
+        y: 15
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea98c68469b94ea0800000000000000
+      internalID: -5887971196401050900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iron-shutter_50
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebc32ff971a56680800000000000000
+      internalID: -8762419954635781151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      iron-shutter_0: -7284474667729352776
+      iron-shutter_1: 1546714046289931396
+      iron-shutter_10: 7274410973290779698
+      iron-shutter_11: 5663141846555091642
+      iron-shutter_12: 461145273604750669
+      iron-shutter_13: -4514763641473370841
+      iron-shutter_14: 754251685224053871
+      iron-shutter_15: 2572720856902728846
+      iron-shutter_16: -1901323356185874514
+      iron-shutter_17: -9167781582325555303
+      iron-shutter_18: -6777661021071050695
+      iron-shutter_19: 781504389620795847
+      iron-shutter_2: 8367402683096380983
+      iron-shutter_20: 2761972603864663338
+      iron-shutter_21: 7819198548705371993
+      iron-shutter_22: 4974537291039808938
+      iron-shutter_23: 5264141237444077416
+      iron-shutter_24: 4562641251599163287
+      iron-shutter_25: 78572585287792328
+      iron-shutter_26: -2834777976970363069
+      iron-shutter_27: 8764347302138259240
+      iron-shutter_28: -7590919347864986876
+      iron-shutter_29: 2681467134592796739
+      iron-shutter_3: 8799537579481521578
+      iron-shutter_30: -2755219929266441216
+      iron-shutter_31: 7335490544410771294
+      iron-shutter_32: -9152674444697383369
+      iron-shutter_33: 478797872201289423
+      iron-shutter_34: -8509993528527357062
+      iron-shutter_35: 3441224054188650432
+      iron-shutter_36: -6785447083082469941
+      iron-shutter_37: 7089223089530775063
+      iron-shutter_38: -8791570078278911410
+      iron-shutter_39: 2505910751004785365
+      iron-shutter_4: 5981793400500726456
+      iron-shutter_40: -6636405618945702610
+      iron-shutter_41: -1363515569363537846
+      iron-shutter_42: 779228457066854456
+      iron-shutter_43: -2752995186132861726
+      iron-shutter_44: -7530934211157061034
+      iron-shutter_45: -2085422413222803255
+      iron-shutter_46: 752230505139888322
+      iron-shutter_47: -1814148355702444800
+      iron-shutter_48: 8706311036066276593
+      iron-shutter_49: -5887971196401050900
+      iron-shutter_5: -2193768139146518717
+      iron-shutter_50: -8762419954635781151
+      iron-shutter_6: -5815882760107999542
+      iron-shutter_7: 7197468893078018414
+      iron-shutter_8: -6846771474641854004
+      iron-shutter_9: -5875667472404428597
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
