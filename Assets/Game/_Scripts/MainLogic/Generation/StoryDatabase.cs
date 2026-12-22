@@ -1,60 +1,91 @@
-
-using System.Collections.Generic;
+using System;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
-[CreateAssetMenu(
-    fileName = "StoryDatabase",
-    menuName = "Game/NPC/Story Database"
-)]
-public class StoryDatabase : ScriptableObject
+public class StoryDatabase : MonoBehaviour
 {
-    [Header("Story Pools")]
+    [SerializeField] private TextAsset storiesJson;
 
-    [SerializeField]
-    private List<string> normalStories = new List<string>();
-
-    [SerializeField]
-    private List<string> inconsistentStories = new List<string>();
-
-    // Возвращает только обычную историю
-    public string GetRandomStory()
+    [Serializable]
+    private sealed class StoryFile
     {
-        return GetRandomFromPool(normalStories);
+        public string[] normalStories;
+        public string[] inconsistentStories;
     }
 
-    // Возвращает обычную или историю с несоответствиями
-    public string GetRandomStory(float inconsistentChance)
+    [NonSerialized] private StoryFile cachedStories;
+
+    private void OnValidate()
     {
-        inconsistentChance = Mathf.Clamp01(inconsistentChance);
-
-        bool useInconsistent =
-            Random.value < inconsistentChance;
-
-        List<string> selectedPool = useInconsistent
-            ? inconsistentStories
-            : normalStories;
-
-        // Если выбранный пул пуст, используем другой
-        if (selectedPool == null || selectedPool.Count == 0)
-        {
-            selectedPool = useInconsistent
-                ? normalStories
-                : inconsistentStories;
-        }
-
-        return GetRandomFromPool(selectedPool);
+        cachedStories = null;
     }
 
-    private string GetRandomFromPool(List<string> pool)
+    public string GetRandomStory(float suspiciousChance = 0f)
     {
-        if (pool == null || pool.Count == 0)
+        return TryGetRandomStory(suspiciousChance, out string story)
+            ? story
+            : string.Empty;
+    }
+
+    public bool TryGetRandomStory(float suspiciousChance, out string story)
+    {
+        story = null;
+        if (!TryLoad())
+            return false;
+
+        float chance = Mathf.Clamp01(suspiciousChance);
+        bool suspicious = chance >= 1f || (chance > 0f && Random.value < chance);
+        string[] pool = suspicious
+            ? cachedStories.inconsistentStories
+            : cachedStories.normalStories;
+
+        story = pool[Random.Range(0, pool.Length)];
+        return true;
+    }
+
+    private bool TryLoad()
+    {
+        if (cachedStories != null)
+            return true;
+
+        if (storiesJson == null || string.IsNullOrWhiteSpace(storiesJson.text))
         {
-            Debug.LogError("StoryDatabase: выбранный пул историй пуст!");
-            return string.Empty;
+            Debug.LogError("StoryDatabase: назначь непустой stories.json в поле Stories Json.", this);
+            return false;
         }
 
-        int index = Random.Range(0, pool.Count);
+        StoryFile data;
+        try
+        {
+            data = JsonUtility.FromJson<StoryFile>(storiesJson.text);
+        }
+        catch (ArgumentException exception)
+        {
+            Debug.LogError($"StoryDatabase: ошибка в {storiesJson.name}: {exception.Message}", this);
+            return false;
+        }
 
-        return pool[index];
+        if (data == null || !ValidPool(data.normalStories) || !ValidPool(data.inconsistentStories))
+        {
+            Debug.LogError("StoryDatabase: нужны два непустых массива без пустых строк: normalStories и inconsistentStories.", this);
+            return false;
+        }
+
+        cachedStories = data;
+        return true;
+    }
+
+    private static bool ValidPool(string[] pool)
+    {
+        if (pool == null || pool.Length == 0)
+            return false;
+
+        foreach (string story in pool)
+        {
+            if (string.IsNullOrWhiteSpace(story))
+                return false;
+        }
+
+        return true;
     }
 }

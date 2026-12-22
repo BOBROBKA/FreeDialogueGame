@@ -13,6 +13,10 @@ public class ClientGenerator : MonoBehaviour
     [FormerlySerializedAs("implants")]
     [SerializeField] private ItemPreset[] items;
 
+    [Tooltip("Вероятность запрещённого товара на одного посетителя: 0.25 = 25%.")]
+    [Range(0f, 1f)]
+    [SerializeField] private float bannedDeviceChance = 1f / 3f;
+
     [Header("Stories")]
     [SerializeField] private StoryDatabase storyDatabase;
 
@@ -34,12 +38,25 @@ public class ClientGenerator : MonoBehaviour
         GenerateClient();
     }
 
+    [ContextMenu("Test Generate Client")]
+    private void TestGenerateClient()
+    {
+        if (!Application.isPlaying)
+            return;
+
+        Debug.Log($"GenerateClient: {GenerateClient()}");
+    }
+
     public bool GenerateClient()
     {
-        if (clientPrefab == null || spawnPoint == null ||
-            storyDatabase == null || itemMonitor == null)
+        var missing = new List<string>();
+        if (clientPrefab == null) missing.Add("Client Prefab");
+        if (spawnPoint == null) missing.Add("Spawn Point");
+        if (storyDatabase == null) missing.Add("Story Database");
+        if (itemMonitor == null) missing.Add("Item Monitor");
+        if (missing.Count > 0)
         {
-            Debug.LogError("ClientGenerator: заполни ссылки в Inspector.", this);
+            Debug.LogError($"ClientGenerator: не назначено: {string.Join(", ", missing)}", this);
             return false;
         }
 
@@ -60,13 +77,20 @@ public class ClientGenerator : MonoBehaviour
         }
 
         ItemPreset preset = validItems[Random.Range(0, validItems.Count)];
-        ImplantStatus status = (ImplantStatus)Random.Range(0, 3);
+        ImplantStatus status = RollStatus();
         string serialNumber = NewSerial();
         string modelName = preset.ModelName.Trim();
 
         int offeredPrice = Mathf.RoundToInt(
             preset.BasePrice * Random.Range(0.6f, 0.9f)
         );
+
+        bool isStolen = status == ImplantStatus.Stolen;
+        bool hasSuspiciousStory = isStolen && Random.Range(0, 2) == 0;
+        bool showInStolenLog = isStolen && !hasSuspiciousStory;
+
+        if (!storyDatabase.TryGetRandomStory(hasSuspiciousStory ? 1f : 0f, out string story))
+            return false;
 
         GameObject clientObject = Instantiate(
             clientPrefab, spawnPoint.position, spawnPoint.rotation
@@ -81,11 +105,17 @@ public class ClientGenerator : MonoBehaviour
 
         client.Initialize(
             preset, status, serialNumber, offeredPrice,
-            storyDatabase.GetRandomStory()
+            story
         );
 
-        List<string> stolenIds = BuildStolenLog(serialNumber, status);
+        List<string> stolenIds = BuildStolenLog(serialNumber, showInStolenLog);
         List<string> bannedModels = BuildBannedList(validItems, modelName, status);
+
+        var appearance = clientObject.GetComponentInChildren<ClientAppearanceGenerator>(true);
+        if (appearance != null)
+            appearance.GenerateAppearance();
+        else
+            Debug.LogWarning("На префабе клиента нет ClientAppearanceGenerator.", clientObject);
 
         ShopClient previousClient = CurrentClient;
         CurrentClient = client;
@@ -106,14 +136,24 @@ public class ClientGenerator : MonoBehaviour
         return true;
     }
 
-    private List<string> BuildStolenLog(string currentId, ImplantStatus status)
+    private ImplantStatus RollStatus()
+    {
+        float chance = Mathf.Clamp01(bannedDeviceChance);
+        if (chance >= 1f || (chance > 0f && Random.value < chance))
+            return ImplantStatus.Banned;
+
+        // Остальные устройства поровну делятся между обычными и крадеными.
+        return Random.Range(0, 2) == 0 ? ImplantStatus.Safe : ImplantStatus.Stolen;
+    }
+
+    private List<string> BuildStolenLog(string currentId, bool showCurrentId)
     {
         int count = Mathf.Clamp(stolenLogCount, 1, 200);
         var logs = new List<string>(count);
 
-        // Текущий номер попадает в ленту только при статусе Stolen.
+        // Случайные номера никогда не должны совпасть с номером устройства.
         var used = new HashSet<string> { currentId };
-        if (status == ImplantStatus.Stolen)
+        if (showCurrentId)
             logs.Add(currentId);
 
         while (logs.Count < count)

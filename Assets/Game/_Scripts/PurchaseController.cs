@@ -21,6 +21,70 @@ public class PurchaseController : MonoBehaviour
 
     private bool busy;
 
+    [Header("Security")]
+    [SerializeField] private Animator redFilterAnimator;
+    [Min(0f)] [SerializeField] private float securityHoldDuration = 2f;
+
+    private static readonly int IsShotDownId = Animator.StringToHash("IsShotDown");
+
+    public bool IsVisitBusy => busy;
+
+    public bool TryCallSecurity(out string error)
+    {
+        ShopClient client = clientGenerator != null ? clientGenerator.CurrentClient : null;
+        if (!CanChangeClient(client, out error))
+            return false;
+
+        if (redFilterAnimator == null || !redFilterAnimator.isActiveAndEnabled ||
+            redFilterAnimator.runtimeAnimatorController == null)
+        {
+            error = "PurchaseController: назначь активный Animator красного фильтра.";
+            return false;
+        }
+
+        ImplantStatus status = client.GetStatus();
+        bool guilty = status == ImplantStatus.Stolen || status == ImplantStatus.Banned;
+
+        busy = true;
+        StartCoroutine(SecurityRoutine(guilty));
+        return true;
+    }
+
+    private IEnumerator SecurityRoutine(bool guilty)
+    {
+        shutters.Close();
+        redFilterAnimator.SetBool(IsShotDownId, true);
+        yield return new WaitForSeconds(closeDuration);
+
+        if (dialogueText != null)
+            dialogueText.SetBlockedByShutters(true);
+
+        yield return new WaitForSeconds(securityHoldDuration);
+
+        if (!guilty)
+        {
+            Debug.LogWarning(
+                "Ложный вызов охраны: устройство легальное, его нельзя было изымать.",
+                this
+            );
+            busy = false;
+            yield break;
+        }
+        else if (!clientGenerator.GenerateClient())
+        {
+            Debug.LogError("Охрана вызвана, но следующий посетитель не создан.", this);
+        }
+
+        redFilterAnimator.SetBool(IsShotDownId, false);
+        shutters.Open();
+        yield return new WaitForSeconds(openDuration);
+
+        if (dialogueText != null)
+            dialogueText.SetBlockedByShutters(false);
+
+        busy = false;
+    }
+
     public bool TryPurchase(ShopClient client, out string error)
     {
         if (!CanChangeClient(client, out error))

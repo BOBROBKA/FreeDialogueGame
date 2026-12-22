@@ -97,6 +97,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3489707236793757700}
   - component: {fileID: 703275823666177615}
+  - component: {fileID: 9030349813108551506}
   m_Layer: 0
   m_Name: Visitor
   m_TagString: Untagged
@@ -133,6 +134,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 41d021dbe3246054cbe3a4cfc4133cd9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &9030349813108551506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7993767953631578926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cbcb45f79d5b8146a391b3b8384b2a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sprites: {fileID: 11400000, guid: f2ccb3ef1a73f2e44b160348b51752f7, type: 2}
+  headRenderer: {fileID: 8990142602087956336}
+  torsoRenderer: {fileID: 5201958741471820293}
 --- !u!1 &8061509916138499541
 GameObject:
   m_ObjectHideFlags: 0

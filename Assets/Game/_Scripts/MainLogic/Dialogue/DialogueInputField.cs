@@ -1,70 +1,128 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(TMP_InputField))]
 public class DialogueInputField : MonoBehaviour
 {
     [SerializeField] private TMP_InputField _inputField;
-    private DialogueManager dialogue;
 
-    private void Start()
+    private GameInputAction input;
+    private bool editing;
+
+    private enum ExitMode { None, Send, KeepDraft }
+    private ExitMode pendingExit;
+
+    private void Awake()
     {
-        _inputField = GetComponent<TMP_InputField>();
+        if (_inputField == null)
+            _inputField = GetComponent<TMP_InputField>();
+    }
 
+    private void OnEnable()
+    {
+        // Не откатываем текст при нажатии Escape.
+        _inputField.restoreOriginalTextOnEscape = false;
+        _inputField.onFocusSelectAll = false;
         _inputField.onSelect.AddListener(OnInputSelected);
         _inputField.onDeselect.AddListener(OnInputDeselected);
-        
-        PlayerInput.Instance.Input.UI.Disable();
-        PlayerInput.Instance.Input.UI.Enable();
-
-        dialogue = ServiceLocator.Instance.Get<DialogueManager>();
     }
 
-    private void OnInputSelected(string text)
+    private void OnInputSelected(string _)
     {
+        if (editing)
+            return;
 
-        Debug.Log("Начали вводить текст");
-        EnableUI();
+        input = PlayerInput.Instance?.Input;
+        if (input == null)
+        {
+            Debug.LogError("DialogueInputField: PlayerInput не инициализирован.", this);
+            return;
+        }
+
+        pendingExit = ExitMode.None;
+        editing = true;
+
+        input.UI.Confirm.performed += OnConfirm;
+        input.UI.Leave.performed += OnLeave;
+
+        input.Gameplay.Disable();
+        input.UI.Enable();
+
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
-        PlayerInput.Instance.Input.UI.Confirm.performed += Confirm;
     }
 
-    private void Confirm(InputAction.CallbackContext context)
+    private void OnConfirm(InputAction.CallbackContext _)
     {
-        dialogue.ProcessMessage(_inputField.text);
+        if (editing && pendingExit == ExitMode.None)
+            pendingExit = ExitMode.Send;
+    }
+
+    private void OnLeave(InputAction.CallbackContext _)
+    {
+        if (editing)
+            pendingExit = ExitMode.KeepDraft;
+    }
+
+    private void LateUpdate()
+    {
+        if (pendingExit == ExitMode.None)
+            return;
+
+        // Даём TextMeshPro обработать ввод за этот кадр.
+        bool send = pendingExit == ExitMode.Send;
+        pendingExit = ExitMode.None;
+        string message = send ? _inputField.text : null;
+
         _inputField.DeactivateInputField();
-    }
-    private void OnInputDeselected(string text)
-    {
 
-        Debug.Log("Вышли из InputField");
-        EnableGameplay();
+        var eventSystem = EventSystem.current;
+        if (eventSystem != null &&
+            eventSystem.currentSelectedGameObject == _inputField.gameObject)
+        {
+            eventSystem.SetSelectedGameObject(null);
+        }
+
+        EndEditing();
+
+        if (!send)
+            return;
+
+        _inputField.SetTextWithoutNotify(string.Empty);
+
+        if (!string.IsNullOrWhiteSpace(message))
+            ServiceLocator.Instance.Get<DialogueManager>().ProcessMessage(message);
+    }
+
+    private void OnInputDeselected(string _)
+    {
+        EndEditing();
+    }
+
+    private void EndEditing()
+    {
+        if (!editing)
+            return;
+
+        editing = false;
+
+        input.UI.Confirm.performed -= OnConfirm;
+        input.UI.Leave.performed -= OnLeave;
+        input.UI.Disable();
+        input.Gameplay.Enable();
+
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
-        PlayerInput.Instance.Input.UI.Confirm.performed -= Confirm;
     }
 
     private void OnDisable()
     {
-        try{
-            PlayerInput.Instance.Input.UI.Confirm.performed -= Confirm;
-        }
-        catch
-        {
-            Debug.LogError("Tried to disable Confirm but ther's no confirm subscribed");
-        }
-        EnableGameplay();
-    }
-    private void EnableGameplay()
-    {
-        PlayerInput.Instance.Input.UI.Disable();
-        PlayerInput.Instance.Input.Gameplay.Enable();
-    }
+        _inputField.onSelect.RemoveListener(OnInputSelected);
+        _inputField.onDeselect.RemoveListener(OnInputDeselected);
 
-    private void EnableUI()
-    {
-        PlayerInput.Instance.Input.UI.Enable();
-        PlayerInput.Instance.Input.Gameplay.Disable();
+        pendingExit = ExitMode.None;
+        EndEditing();
     }
 }
