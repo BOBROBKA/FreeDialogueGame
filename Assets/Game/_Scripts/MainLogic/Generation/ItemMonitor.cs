@@ -10,12 +10,32 @@ public class ItemMonitor : MonoBehaviour
 
     [Header("Tablet")]
     [SerializeField] private TabletRegistry tabletRegistry;
+    [SerializeField] private TMP_Text logIndexText;
+
+    private int lastIndex = -1;
+
+    private void LateUpdate()
+    {
+        if (tabletRegistry == null || logIndexText == null)
+            return;
+
+        int index = tabletRegistry.TopVisibleIndex;
+
+        if (index == lastIndex)
+            return;
+
+        lastIndex = index;
+        logIndexText.text = index > 0 ? index.ToString() : "";
+    }
 
     public void ShowItem(Sprite sprite, string id, string model)
     {
         if (iconRenderer == null || idText == null || modelText == null)
         {
-            Debug.LogError("ItemMonitor: назначь иконку и оба текста.", this);
+            Debug.LogError(
+                "ItemMonitor: назначь иконку и оба текста.",
+                this
+            );
             return;
         }
 
@@ -34,10 +54,14 @@ public class ItemMonitor : MonoBehaviour
 
         if (tabletRegistry == null)
         {
-            Debug.LogError("ItemMonitor: назначь Tablet Registry.", this);
+            Debug.LogError(
+                "ItemMonitor: назначь Tablet Registry.",
+                this
+            );
             return;
         }
 
         tabletRegistry.SetLists(stolenIds, bannedModels);
+        lastIndex = -1;
     }
 }

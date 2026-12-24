@@ -7,6 +7,8 @@ public static class ClassificationActions
     public static string Story() => "story";
     public static string Buy() => "buy";
     public static string Agree() => "agree";
+    public static string Greeting() => "greeting";
+    public static string Offer() => "offer";
     public static string Nonsens() => "nonsens";
 
     public static string[] GetValidActions() => new string[]
@@ -18,6 +20,8 @@ public static class ClassificationActions
         Story(),
         Buy(),
         Agree(),
+        Greeting(),
+        Offer(),
         Nonsens()
     };
 }

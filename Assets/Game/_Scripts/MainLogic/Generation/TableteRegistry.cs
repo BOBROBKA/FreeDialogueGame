@@ -18,29 +18,62 @@ public class TabletRegistry : MonoBehaviour
     private float viewportHeight;
     private float cycleHeight;
     private float offset;
+    private int logCount;
+
+    public int TopVisibleIndex
+    {
+        get
+        {
+            if (logCount == 0)
+                return 0;
+
+            if (cycleHeight <= 0f)
+                return 1;
+
+            float lineHeight = cycleHeight / logCount;
+
+            int index = Mathf.FloorToInt(offset / lineHeight);
+
+            return Mathf.Clamp(index, 0, logCount - 1) + 1;
+        }
+    }
 
     public void SetLists(
         IReadOnlyList<string> stolenIds,
         IReadOnlyList<string> bannedModels)
     {
+        // Автоматически получаем количество ID из генератора.
+        logCount = stolenIds?.Count ?? 0;
+
         if (stolenLogText == null || bannedModelsText == null)
         {
-            Debug.LogError("TabletRegistry: назначь оба текста в Inspector.", this);
+            Debug.LogError(
+                "TabletRegistry: назначь оба текста в Inspector.",
+                this
+            );
             return;
         }
 
-        bannedModelsText.text = bannedModels != null && bannedModels.Count > 0
-            ? string.Join("\n", bannedModels)
-            : "Нет записей";
+        bannedModelsText.text =
+            bannedModels != null && bannedModels.Count > 0
+                ? string.Join("\n", bannedModels)
+                : "Нет записей";
 
         viewport = stolenLogText.rectTransform.parent as RectTransform;
+
         if (viewport == null)
         {
-            Debug.LogError("StolenLog должен быть внутри StolenViewport.", this);
+            Debug.LogError(
+                "StolenLog должен быть внутри StolenViewport.",
+                this
+            );
             return;
         }
 
-        logBlock = stolenIds != null ? string.Join("\n", stolenIds) : "";
+        logBlock = stolenIds != null
+            ? string.Join("\n", stolenIds)
+            : "";
+
         offset = 0f;
         RebuildLog();
     }
@@ -57,10 +90,14 @@ public class TabletRegistry : MonoBehaviour
             return;
         }
 
-        // Разница высот учитывает обычный межстрочный шаг на стыке.
-        float oneBlockHeight = stolenLogText.GetPreferredValues(logBlock).y;
+        float oneBlockHeight =
+            stolenLogText.GetPreferredValues(logBlock).y;
+
         string twoBlocks = logBlock + "\n" + logBlock;
-        cycleHeight = stolenLogText.GetPreferredValues(twoBlocks).y - oneBlockHeight;
+
+        cycleHeight =
+            stolenLogText.GetPreferredValues(twoBlocks).y
+            - oneBlockHeight;
 
         if (cycleHeight <= 0f)
         {
@@ -69,8 +106,9 @@ public class TabletRegistry : MonoBehaviour
             return;
         }
 
-        // Заполняем видимую область даже в конце оборота.
-        int copies = Mathf.CeilToInt(viewportHeight / cycleHeight) + 2;
+        int copies =
+            Mathf.CeilToInt(viewportHeight / cycleHeight) + 2;
+
         var buffer = new StringBuilder();
 
         for (int i = 0; i < copies; i++)
@@ -83,6 +121,7 @@ public class TabletRegistry : MonoBehaviour
 
         string text = buffer.ToString();
         stolenLogText.text = text;
+
         stolenLogText.rectTransform.SetSizeWithCurrentAnchors(
             RectTransform.Axis.Vertical,
             Mathf.Ceil(stolenLogText.GetPreferredValues(text).y)

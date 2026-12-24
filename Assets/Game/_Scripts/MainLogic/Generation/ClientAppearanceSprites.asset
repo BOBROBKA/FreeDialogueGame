@@ -13,11 +13,16 @@ MonoBehaviour:
   m_Name: ClientAppearanceSprites
   m_EditorClassIdentifier: 
   heads:
-  - {fileID: 3083089168873209362, guid: 16dd7f8de5f5e524180f292dfb2bb546, type: 3}
-  - {fileID: -3557554893070573299, guid: 16dd7f8de5f5e524180f292dfb2bb546, type: 3}
-  - {fileID: -4256427906160430202, guid: 16dd7f8de5f5e524180f292dfb2bb546, type: 3}
-  - {fileID: -6066236442320969475, guid: 16dd7f8de5f5e524180f292dfb2bb546, type: 3}
+  - {fileID: 637092647, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: -475479243, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: 579405133, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: 2031525948, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: 1097299121, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: 74398291, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
   torsos:
-  - {fileID: -1509298647979629103, guid: 16dd7f8de5f5e524180f292dfb2bb546, type: 3}
-  - {fileID: -3889344650559148656, guid: 16dd7f8de5f5e524180f292dfb2bb546, type: 3}
-  - {fileID: 1820790034032967366, guid: 16dd7f8de5f5e524180f292dfb2bb546, type: 3}
+  - {fileID: 1653912501, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: 1916669382, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: -1106193827, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: -1114309304, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: 1593658066, guid: fed569cb598cba043b8db7c80b95b521, type: 3}
+  - {fileID: 683229848, guid: fed569cb598cba043b8db7c80b95b521, type: 3}

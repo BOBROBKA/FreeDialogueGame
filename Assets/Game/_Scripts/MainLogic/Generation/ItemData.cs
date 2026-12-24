@@ -20,6 +20,7 @@ public class ItemData
 
     public string SerialNumber { get; private set; }
 
+    public int InitialOfferedPrice { get; private set; }
     public int OfferedPrice { get; private set; }
 
     public ItemData(
@@ -34,6 +35,15 @@ public class ItemData
         Preset = preset;
         Status = status;
         SerialNumber = serialNumber;
-        OfferedPrice = offeredPrice;
+        InitialOfferedPrice = Math.Max(1, offeredPrice);
+        OfferedPrice = InitialOfferedPrice;
+    }
+    // Торг меняет только цену конкретного экземпляра, не ScriptableObject.
+    internal void SetAgreedPrice(int price)
+    {
+        if (price <= 0 || price > InitialOfferedPrice)
+            throw new ArgumentOutOfRangeException(nameof(price));
+
+        OfferedPrice = price;
     }
 }

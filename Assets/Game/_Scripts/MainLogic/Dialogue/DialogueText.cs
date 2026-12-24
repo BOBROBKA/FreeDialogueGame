@@ -20,6 +20,8 @@ public class DialogueText : MonoBehaviour
     private bool isTyping;
     private bool blockedByShutters;
 
+    public bool IsBlockedByShutters => blockedByShutters;
+
     public void ShowText(string message)
     {
         if (blockedByShutters || text == null)
